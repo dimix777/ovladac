@@ -1,6 +1,6 @@
 {
- "code": 20,
- "name": "2.9",
- "news": "Myška pre stick, vlastné skratky v spálni, názvy a ikonky zariadení",
- "sha256": "d1074ef3914b07252e28f68ae5aa760a6a9356ae74b18b496066aa113baff43b"
+ "code": 21,
+ "name": "3.0",
+ "news": "Opravené skratky na sticku",
+ "sha256": "a59229acd5775b262c85c6c5691e2922f949a23bf28a0deb04ae06e383bd81ef"
 }
