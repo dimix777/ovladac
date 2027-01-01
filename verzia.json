@@ -1,6 +1,6 @@
 {
- "code": 23,
- "name": "3.2",
- "news": "Virtuálny gamepad, tichšia aktualizácia",
- "sha256": "b543a05ecd45d30a4d0280e19ca2b709cd26cdf88ee4f273bd18bd9b5fd52470"
+ "code": 24,
+ "name": "3.3",
+ "news": "Aktualizácia nikdy nepustí zvuk naplno",
+ "sha256": "41da162e1132ad6094c0841b25936278019b24b9a44ad814357b5b3228ed597b"
 }
