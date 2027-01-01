@@ -1,6 +1,6 @@
 {
- "code": 18,
- "name": "2.7",
- "news": "Ďalšie boxy a telky (Mi Stick), skrývanie a poradie zariadení",
- "sha256": "5ce4585af25db6acd1afb5036970765dcb9abc8afb4a1bab79f9be97a8c7b6c9"
+ "code": 19,
+ "name": "2.8",
+ "news": "Trpezlivejšie hľadanie a pridanie podľa IP adresy",
+ "sha256": "0e07bfaa7544abcc190077bd432404d888966668cda7ca9de3092460272fd935"
 }
