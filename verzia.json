@@ -1,6 +1,6 @@
 {
- "code": 19,
- "name": "2.8",
- "news": "Trpezlivejšie hľadanie a pridanie podľa IP adresy",
- "sha256": "0e07bfaa7544abcc190077bd432404d888966668cda7ca9de3092460272fd935"
+ "code": 20,
+ "name": "2.9",
+ "news": "Myška pre stick, vlastné skratky v spálni, názvy a ikonky zariadení",
+ "sha256": "d1074ef3914b07252e28f68ae5aa760a6a9356ae74b18b496066aa113baff43b"
 }
