@@ -1,6 +1,6 @@
 {
- "code": 21,
- "name": "3.0",
- "news": "Opravené skratky na sticku",
- "sha256": "a59229acd5775b262c85c6c5691e2922f949a23bf28a0deb04ae06e383bd81ef"
+ "code": 22,
+ "name": "3.1",
+ "news": "Zoznam appiek: inštalovanie z obchodu, odinštalovanie, skratky",
+ "sha256": "257a0652e5cec4b753512f0402f6c9ff056fda293f50e7b820a0a90d30808966"
 }
