@@ -1,6 +1,6 @@
 {
- "code": 22,
- "name": "3.1",
- "news": "Zoznam appiek: inštalovanie z obchodu, odinštalovanie, skratky",
- "sha256": "257a0652e5cec4b753512f0402f6c9ff056fda293f50e7b820a0a90d30808966"
+ "code": 23,
+ "name": "3.2",
+ "news": "Virtuálny gamepad, tichšia aktualizácia",
+ "sha256": "b543a05ecd45d30a4d0280e19ca2b709cd26cdf88ee4f273bd18bd9b5fd52470"
 }
