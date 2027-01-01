@@ -1,6 +1,6 @@
 {
- "code": 17,
- "name": "2.6",
- "news": "aktualizácia na jedno ťuknutie",
- "sha256": "ec7690e08bab8233fcfca94c43bedb7fd29e3142ead4fce490545a67159c6a9e"
+ "code": 18,
+ "name": "2.7",
+ "news": "Ďalšie boxy a telky (Mi Stick), skrývanie a poradie zariadení",
+ "sha256": "5ce4585af25db6acd1afb5036970765dcb9abc8afb4a1bab79f9be97a8c7b6c9"
 }
